@@ -7,20 +7,20 @@
 
 buildNpmPackage rec {
   pname = "youtarr-client";
-  version = "1.95.0";
+  version = "1.97.2";
 
   src = fetchFromGitHub {
     owner = "DialmasterOrg";
     repo = "Youtarr";
     rev = "v${version}";
-    hash = "sha256-SI94ueBwDiAxZIxIpV/QKFOOALWkRnjnATcqRawn7G4=";
+    hash = "sha256-ckgOTihwtP/rf8FVXr9eoTng3+ZyRTWdChdpxHdq5+0=";
   };
 
   sourceRoot = "source/client";
 
   # Nix needs the hash of the npm dependencies.
   # We set this to fakeHash initially so Nix can calculate and print the correct one.
-  npmDepsHash = "sha256-ICn+iUH3WFbzQDryCU/hZAhnQ7dfS6aUrB/i/OfclRU=";
+  npmDepsHash = "sha256-dcLCUyd1avFU02CSMc8l+9q9on2De6mdEBIPPV512jQ=";
 
   # Disable running checkPhase (tests) since we only want to build the production bundle
   doCheck = false;

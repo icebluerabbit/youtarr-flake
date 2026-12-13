@@ -14,7 +14,7 @@
 
 let
   pname = "youtarr";
-  version = "1.95.0";
+  version = "1.97.2";
 in
 buildNpmPackage {
   inherit pname version;
@@ -23,7 +23,7 @@ buildNpmPackage {
     owner = "DialmasterOrg";
     repo = "Youtarr";
     rev = "v${version}";
-    hash = "sha256-SI94ueBwDiAxZIxIpV/QKFOOALWkRnjnATcqRawn7G4=";
+    hash = "sha256-ckgOTihwtP/rf8FVXr9eoTng3+ZyRTWdChdpxHdq5+0=";
   };
 
   # Use NodeJS required by Youtarr's package.json (engines: >=20.19.0)
@@ -31,7 +31,7 @@ buildNpmPackage {
 
   # Nix needs the hash of the npm dependencies.
   # We set this to fakeHash initially so Nix can calculate and print the correct one.
-  npmDepsHash = "sha256-2OWGJt7Yo2FDs+u49mzsh82AmUiWMVlT1XO7A4sTe/c=";
+  npmDepsHash = "sha256-mxITHQtf611muJ8iV1gst1JoCOd65qqGnyaNydWiI0k=";
 
   # The backend is a standard Express app without a build compilation step.
   dontNpmBuild = true;
